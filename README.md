@@ -1,6 +1,6 @@
 ## Status
 Pilot complete on one public sample. Extending to more sections.
-
+Method design follows ideas from HEST (Mahmood Lab, NeurIPS 2024); this project does not use the HEST library or data.
 ## Data
 - GSM6690475 (GEO series GSE213216): endometriosis lesion, 10x Visium,
   1,388 in-tissue spots, full-resolution H&E image (0.43 um/px).
