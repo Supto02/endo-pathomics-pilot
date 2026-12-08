@@ -1,0 +1,7 @@
+dataset,where,date_checked,files_found,resolution_um_per_px,usable,notes
+GSE291389,GEO,2026-12-08,"gene count tables only (matrix, features, barcodes) for 3 samples",n/a,no,"Excluded: no tissue images and no spot coordinates in the GEO files. Samples: normal endometrium, endometriosis, endometriosis-associated ovarian cancer."
+GSM6690475,"GEO (series GSE213216, sample BEME_346)",2026-12-08,"matrix, barcodes, features, tissue positions, scale factors, hires PNG, full-res TIFF",full-res 0.43; hires PNG 3.40,yes,Audit passed. Use the full-res TIFF for analysis and the PNG only for figures. TIFF is about 976 MB unzipped.
+GSM6690476,GEO,,not checked yet,,unknown,Second lesion sample. Check its GEO page for the same file types.
+E-MTAB-14058,ArrayExpress / BioStudies,2026-12-08,"14 files listed. Page 1 shows FX0028.zip, three .tif images and one .ndpi image. Pages 2 and 3 not yet checked.",,unknown,"Endometrium from women with and without endometriosis, natural cycles, Visium v1. Need all 14 file names."
+E-MTAB-9260,ArrayExpress,,not checked yet,,unknown,"Normal uterus, proliferative and secretory phase."
+GSE287278,GEO,,not checked yet,,unknown,"Mid-luteal endometrium, control vs repeated implantation failure, with H&E images."
